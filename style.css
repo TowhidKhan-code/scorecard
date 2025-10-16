@@ -1,0 +1,50 @@
+@font-face {
+  font-family: E1234;
+  src: url(E1234-G3KXD.ttf);
+}
+
+body{
+  text-align: center;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif
+}
+
+.container{
+  display: flex;
+  justify-content: space-around;
+  background-color: #152040;
+  color: white;
+  padding: 20px;
+}
+
+.home-title, .guest-title{
+  font-size: 30px;
+  margin: 0;
+}
+
+.home-score-background, .guest-score-background{
+  background-color: #000001;
+  height: 60px;
+  width:100px;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px 0 20px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#home-score-el , #guest-score-el{
+  font-size: 50px;
+  color: #ff3333;
+  font-family: E1234;
+}
+
+.btn{
+  background-color: #152040;
+  color: white;
+  border: 1px solid #fbfaf0;
+  border-radius: 4px;
+  padding: 6px;
+  margin-right: 3px;
+}

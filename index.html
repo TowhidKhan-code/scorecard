@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basketball Scorecard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="home-score">
+      <h3 class="home-title">HOME</h3>
+      <div class="home-score-background">
+        <h3 id="home-score-el">0</h3>
+      </div>
+      
+        <button class="btn" id="freethrow-home-el" onclick="add1Home()">+1</button>
+        <button class="btn" id="midrange-home-el" onclick="add2Home()">+2</button>
+        <button class="btn" id="longthree-home-el" onclick="add3Home()">+3</button>
+        <button class="btn reset" id="reset-homeel" onclick="resetHomeScore()">RESET</button>
+      </div>
+      <div class="guest-score">
+        <h3 class="guest-title">GUEST</h3>
+        <div class="guest-score-background">
+          <h3 id="guest-score-el">0</h3>
+        </div>
+        <button class="btn" id="freethrow-guest-el" onclick="add1Guest()">+1</button>
+        <button class="btn" id="midrange-guest-el" onclick="add2Guest()">+2</button>
+        <button class="btn" id="longthree-guest-el" onclick="add3Guest()">+3</button>
+        <button class="btn reset" id="reset-guest-el" onclick="resetGuestScore()">RESET</button>
+      </div>
+      
+    </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
